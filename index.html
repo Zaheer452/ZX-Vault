@@ -1,76 +1,302 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0a0a0c"><title>ZAHEER — Author's Vault</title>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0a0a0c"><title>ZX ARCHIVES — Author's Vault</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0a0a0c;--panel:#131318;--panel2:#19191f;--line:#2a1216;--red:#b91c1c;--hot:#dc2626;--white:#f4f4f5;--muted:#a1a1aa;--green:#8ab89a}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -20%,#351014 0,transparent 42%),var(--bg);color:var(--white);font:14px Inter,system-ui,sans-serif;min-height:100vh}button,input,select,textarea{font:inherit}button{cursor:pointer}.serif,h1,h2,h3,.book-title{font-family:Cinzel,Georgia,serif;letter-spacing:.04em}header{position:sticky;top:0;z-index:5;background:#0a0a0cee;backdrop-filter:blur(18px);border-bottom:1px solid var(--line);padding:12px 16px;display:flex;align-items:center;justify-content:space-between;gap:10px}.brand{display:flex;align-items:center;gap:10px}.sigil{width:34px;height:34px;border:1px solid #76202a;border-radius:50%;display:grid;place-items:center;color:#ef4444;font:700 18px Cinzel;box-shadow:0 0 20px #b91c1c30}.brand strong{font:600 13px Cinzel;letter-spacing:.15em}.brand small{display:block;color:var(--muted);font-size:9px;letter-spacing:.2em;margin-top:2px}.actions{display:flex;gap:7px}.btn{border:1px solid #482027;background:#1a1014;color:var(--white);border-radius:9px;padding:10px 12px;font-size:12px;font-weight:600;min-height:40px}.btn.primary{background:linear-gradient(135deg,#991b1b,#c21f2b);border-color:#d33b43}.btn.ghost{background:transparent;border-color:#302027;color:#c7c7ce}.btn:active{transform:scale(.98)}.wrap{max-width:1100px;margin:auto;padding:22px 16px 90px}.eyebrow{color:#d14a55;letter-spacing:.2em;text-transform:uppercase;font-size:10px;font-weight:700}.topline{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:18px}h1{font-size:clamp(23px,5vw,34px);margin:5px 0 0}h2{font-size:18px;margin:0 0 14px}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:1fr;gap:12px}.card{background:linear-gradient(145deg,#17171d,#101014);border:1px solid var(--line);border-radius:15px;padding:16px;box-shadow:0 10px 35px #0005}.hero{display:grid;grid-template-columns:116px 1fr;align-items:center;gap:18px}.ring{width:112px;height:112px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--hot) var(--p,0%),#302027 0);position:relative}.ring:before{content:"";position:absolute;inset:7px;border-radius:50%;background:#131318}.ringin{z-index:1;text-align:center}.ringin b{font-size:23px;display:block}.ringin small{font-size:9px;color:var(--muted);letter-spacing:.12em}.metric{font-size:clamp(23px,6vw,32px);font-weight:700;letter-spacing:-.04em}.progress{height:7px;background:#302027;border-radius:9px;overflow:hidden;margin:12px 0 8px}.progress span{display:block;height:100%;background:linear-gradient(90deg,#7f1d1d,#ef4444);border-radius:9px}.split{display:flex;justify-content:space-between;gap:8px;font-size:11px;color:var(--muted)}.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.stat{background:#111116;border:1px solid #292027;border-radius:11px;padding:12px;min-width:0}.stat small{color:var(--muted);font-size:10px}.stat b{display:block;font-size:20px;margin-top:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.section-head{display:flex;align-items:center;justify-content:space-between;margin:22px 0 12px}.section-head h2{margin:0}.logrow{display:grid;grid-template-columns:1fr 100px;gap:8px;margin-top:13px}.field{width:100%;background:#0c0c10;border:1px solid #35232a;color:var(--white);border-radius:9px;padding:12px;min-height:44px;outline:none}.field:focus{border-color:#b91c1c;box-shadow:0 0 0 2px #b91c1c25}textarea.field{min-height:120px;resize:vertical}.heat{display:grid;grid-template-columns:repeat(10,1fr);gap:5px;margin-top:12px}.heat i{aspect-ratio:1;border-radius:3px;background:#242127;border:1px solid #32252a}.heat i.hit{background:#b91c1c;box-shadow:0 0 10px #dc262655;border-color:#ed4545}.heat i.mid{background:#641a22}.tabs{display:flex;gap:6px;overflow:auto;padding:4px 0 12px;scrollbar-width:none}.tab{white-space:nowrap;background:transparent;border:1px solid #302027;color:var(--muted);border-radius:20px;padding:9px 14px;font-size:12px}.tab.active{background:#38141b;color:#fff;border-color:#9f2732}.books{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.book{border:1px solid #342027;background:#141318;border-radius:12px;overflow:hidden;min-width:0}.cover{height:125px;background:linear-gradient(145deg,#5b1821,#170d12 65%,#09090b);display:flex;align-items:end;padding:12px;position:relative}.cover:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 80% 10%,#e33a482e,transparent 50%)}.cover span{z-index:1;font:600 14px Cinzel;text-shadow:0 2px 12px #000}.bookbody{padding:11px}.tag{display:inline-block;font-size:9px;color:#e5a0a5;background:#32151b;border:1px solid #51212a;border-radius:20px;padding:4px 7px;margin:2px 3px 0 0}.bookbody small{color:var(--muted)}.book-title{font-size:12px;line-height:1.5;display:block;margin-bottom:5px}.bookactions{display:flex;gap:6px;margin-top:10px}.bookactions button{flex:1;padding:8px 5px;font-size:10px}.empty{text-align:center;padding:30px 12px;color:var(--muted);border:1px dashed #3a252b;border-radius:12px}.hidden{display:none!important}.modal{position:fixed;inset:0;background:#000b;z-index:10;display:flex;align-items:end;justify-content:center;padding:12px}.dialog{width:100%;max-width:650px;max-height:90vh;overflow:auto;background:#141318;border:1px solid #5a2029;border-radius:18px;padding:18px;box-shadow:0 20px 90px #000}.dialoghead{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}.dialog h2{font:600 18px Cinzel}.formgrid{display:grid;grid-template-columns:1fr;gap:10px}.formgrid label{font-size:11px;color:var(--muted);display:block}.formgrid label input,.formgrid label select,.formgrid label textarea{margin-top:6px}.full{grid-column:1/-1}.bottomnav{position:fixed;bottom:0;left:0;right:0;z-index:20;background:#0c0c10ee;backdrop-filter:blur(16px);border-top:1px solid var(--line);display:flex;justify-content:space-around;padding:8px 5px max(8px,env(safe-area-inset-bottom))}.bottomnav button{position:relative;z-index:21;touch-action:manipulation;-webkit-tap-highlight-color:transparent;background:none;border:0;color:var(--muted);font-size:10px;padding:10px 10px;min-width:65px;min-height:52px}.bottomnav button.active{color:#f87171}.bottomnav span{display:block;font-size:18px;margin-bottom:3px}.notice{font-size:11px;color:var(--muted);line-height:1.6}.ledger{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid #2c2025;font-size:12px}.reader{white-space:pre-wrap;line-height:1.8;font-size:14px;color:#ddd;max-height:60vh;overflow:auto}.pill{border:1px solid #40232a;color:#d9a2a7;border-radius:20px;padding:4px 8px;font-size:10px}
+:root{--bg:#0a0a0c;--panel:#131318;--panel2:#19191f;--line:#2a1216;--red:#b91c1c;--hot:#dc2626;--white:#f4f4f5;--muted:#a1a1aa;--green:#8ab89a}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -20%,#351014 0,transparent 42%),var(--bg);color:var(--white);font:14px Inter,system-ui,sans-serif;min-height:100vh}button,input,select,textarea{font:inherit}button{cursor:pointer}.serif,h1,h2,h3,.book-title{font-family:Cinzel,Georgia,serif;letter-spacing:.04em}header{position:sticky;top:0;z-index:5;background:#0a0a0cee;backdrop-filter:blur(18px);border-bottom:1px solid var(--line);padding:12px 16px;display:flex;align-items:center;justify-content:space-between;gap:10px}.brand{display:flex;align-items:center;gap:10px}.sigil{width:34px;height:34px;border:1px solid #76202a;border-radius:50%;display:grid;place-items:center;color:#ef4444;font:700 18px Cinzel;box-shadow:0 0 20px #b91c1c30}.brand strong{font:600 13px Cinzel;letter-spacing:.15em}.brand small{display:block;color:var(--muted);font-size:9px;letter-spacing:.2em;margin-top:2px}.actions{display:flex;gap:7px}.btn{border:1px solid #482027;background:#1a1014;color:var(--white);border-radius:9px;padding:10px 12px;font-size:12px;font-weight:600;min-height:40px}.btn.primary{background:linear-gradient(135deg,#991b1b,#c21f2b);border-color:#d33b43}.btn.ghost{background:transparent;border-color:#302027;color:#c7c7ce}.btn:active{transform:scale(.98)}.wrap{max-width:1100px;margin:auto;padding:22px 16px 90px}.eyebrow{color:#d14a55;letter-spacing:.2em;text-transform:uppercase;font-size:10px;font-weight:700}.topline{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:18px}h1{font-size:clamp(23px,5vw,34px);margin:5px 0 0}h2{font-size:18px;margin:0 0 14px}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:1fr;gap:12px}.card{background:linear-gradient(145deg,#17171d,#101014);border:1px solid var(--line);border-radius:15px;padding:16px;box-shadow:0 10px 35px #0005}.hero{display:grid;grid-template-columns:116px 1fr;align-items:center;gap:18px}.ring{width:112px;height:112px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--hot) var(--p,0%),#302027 0);position:relative}.ring:before{content:"";position:absolute;inset:7px;border-radius:50%;background:#131318}.ringin{z-index:1;text-align:center}.ringin b{font-size:23px;display:block}.ringin small{font-size:9px;color:var(--muted);letter-spacing:.12em}.metric{font-size:clamp(23px,6vw,32px);font-weight:700;letter-spacing:-.04em}.progress{height:7px;background:#302027;border-radius:9px;overflow:hidden;margin:12px 0 8px}.progress span{display:block;height:100%;background:linear-gradient(90deg,#7f1d1d,#ef4444);border-radius:9px}.split{display:flex;justify-content:space-between;gap:8px;font-size:11px;color:var(--muted)}.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.stat{background:#111116;border:1px solid #292027;border-radius:11px;padding:12px;min-width:0}.stat small{color:var(--muted);font-size:10px}.stat b{display:block;font-size:20px;margin-top:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.section-head{display:flex;align-items:center;justify-content:space-between;margin:22px 0 12px}.section-head h2{margin:0}.logrow{display:grid;grid-template-columns:1fr 100px;gap:8px;margin-top:13px}.field{width:100%;background:#0c0c10;border:1px solid #35232a;color:var(--white);border-radius:9px;padding:12px;min-height:44px;outline:none}.field:focus{border-color:#b91c1c;box-shadow:0 0 0 2px #b91c1c25}textarea.field{min-height:120px;resize:vertical}.heat{display:grid;grid-template-columns:repeat(10,1fr);gap:5px;margin-top:12px}.heat i{aspect-ratio:1;border-radius:3px;background:#242127;border:1px solid #32252a}.heat i.hit{background:#b91c1c;box-shadow:0 0 10px #dc262655;border-color:#ed4545}.heat i.mid{background:#641a22}.tabs{display:flex;gap:6px;overflow:auto;padding:4px 0 12px;scrollbar-width:none}.tab{white-space:nowrap;background:transparent;border:1px solid #302027;color:var(--muted);border-radius:20px;padding:9px 14px;font-size:12px}.tab.active{background:#38141b;color:#fff;border-color:#9f2732}.books{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.book{border:1px solid #342027;background:#141318;border-radius:12px;overflow:hidden;min-width:0}.cover{height:125px;background:linear-gradient(145deg,#5b1821,#170d12 65%,#09090b);background-size:cover;background-position:center;display:flex;align-items:end;padding:12px;position:relative}.cover:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 80% 10%,#e33a482e,transparent 50%)}.cover span{z-index:1;font:600 14px Cinzel;text-shadow:0 2px 12px #000}.bookbody{padding:11px}.tag{display:inline-block;font-size:9px;color:#e5a0a5;background:#32151b;border:1px solid #51212a;border-radius:20px;padding:4px 7px;margin:2px 3px 0 0}.bookbody small{color:var(--muted)}.book-title{font-size:12px;line-height:1.5;display:block;margin-bottom:5px}.bookactions{display:flex;gap:6px;margin-top:10px}.bookactions button{flex:1;padding:8px 5px;font-size:10px}.empty{text-align:center;padding:30px 12px;color:var(--muted);border:1px dashed #3a252b;border-radius:12px}.hidden{display:none!important}.modal{position:fixed;inset:0;background:#000b;z-index:10;display:flex;align-items:end;justify-content:center;padding:12px}.dialog{width:100%;max-width:650px;max-height:90vh;overflow:auto;background:#141318;border:1px solid #5a2029;border-radius:18px;padding:18px;box-shadow:0 20px 90px #000}.dialoghead{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}.dialog h2{font:600 18px Cinzel}.formgrid{display:grid;grid-template-columns:1fr;gap:10px}.formgrid label{font-size:11px;color:var(--muted);display:block}.formgrid label input,.formgrid label select,.formgrid label textarea{margin-top:6px}.full{grid-column:1/-1}.bottomnav{position:fixed;bottom:0;left:0;right:0;z-index:20;background:#0c0c10ee;backdrop-filter:blur(16px);border-top:1px solid var(--line);display:flex;justify-content:space-around;padding:8px 5px max(8px,env(safe-area-inset-bottom))}.bottomnav button{position:relative;z-index:21;touch-action:manipulation;-webkit-tap-highlight-color:transparent;background:none;border:0;color:var(--muted);font-size:10px;padding:10px 10px;min-width:65px;min-height:52px}.bottomnav button.active{color:#f87171}.bottomnav span{display:block;font-size:18px;margin-bottom:3px}.notice{font-size:11px;color:var(--muted);line-height:1.6}.ledger{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid #2c2025;font-size:12px}.reader{white-space:pre-wrap;line-height:1.8;font-size:14px;color:#ddd;max-height:60vh;overflow:auto}.pill{border:1px solid #40232a;color:#d9a2a7;border-radius:20px;padding:4px 8px;font-size:10px}
+.mini{min-height:32px;padding:4px 9px;font-size:11px}.rowact{display:flex;gap:8px;align-items:center;flex-shrink:0}.stack>.card{margin-top:12px}.warn{color:#fca5a5}
+body:not(.authed) header,body:not(.authed) main,body:not(.authed) .bottomnav{display:none}body.authed #gate{display:none}#gate{max-width:420px;margin:auto;padding:48px 16px}
 @media(min-width:700px){.wrap{padding:30px 24px 50px}.grid{grid-template-columns:1.25fr .75fr}.stats{grid-template-columns:repeat(4,minmax(0,1fr))}.books{grid-template-columns:repeat(3,minmax(0,1fr))}.formgrid{grid-template-columns:1fr 1fr}.bottomnav{position:static;justify-content:flex-start;padding:10px max(calc((100vw - 1050px)/2),20px);gap:15px}.modal{align-items:center}.hero{grid-template-columns:140px 1fr}.ring{width:132px;height:132px}}
 </style></head><body>
-<header><div class="brand"><div class="sigil">Z</div><div><strong>ZAHEER</strong><small>AUTHOR'S PRIVATE VAULT</small></div></div><div class="actions"><button class="btn ghost" id="backupBtn">Backup</button><button class="btn ghost" id="importBtn">Restore</button><input id="importFile" type="file" accept=".json,application/json" hidden></div></header>
+
+<div id="gate">
+  <div style="text-align:center;margin-bottom:18px"><div class="sigil" style="margin:0 auto 12px;width:52px;height:52px;font-size:26px">Z</div><h1>ZX ARCHIVES</h1><p class="muted" style="margin:6px 0 0">Private writing tracker &amp; manuscript vault</p></div>
+  <div class="card">
+    <div class="tabs"><button type="button" class="tab active" id="tLogin">Log In</button><button type="button" class="tab" id="tSignup">Sign Up</button></div>
+    <form id="authForm" class="formgrid" style="grid-template-columns:1fr">
+      <input class="field hidden" id="an" placeholder="Author / display name">
+      <input class="field" id="au" placeholder="Username or email" required autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false">
+      <div style="position:relative"><input class="field" id="ap" type="password" placeholder="Password (6+ characters)" required minlength="6" autocomplete="current-password" style="padding-right:78px"><button type="button" id="apt" class="btn ghost" style="position:absolute;right:4px;top:4px;min-height:36px;padding:0 12px">Show</button></div>
+      <button class="btn primary" id="authBtn">Log in</button>
+    </form>
+    <p class="notice" id="gateNote" style="margin-bottom:0"></p>
+  </div>
+</div>
+
+<header><div class="brand"><div class="sigil">Z</div><div><strong>ZX ARCHIVES</strong><small>AUTHOR'S PRIVATE VAULT</small></div></div><div class="actions"><button class="btn ghost" id="backupBtn">Backup</button><button class="btn ghost" id="importBtn">Restore</button><input id="importFile" type="file" accept=".json,application/json" hidden></div></header>
 <main class="wrap">
 <section id="dashboard">
-<div class="topline"><div><div class="eyebrow">Friday · The work continues</div><h1>Writer's Dashboard</h1></div><span class="pill" id="todayDate"></span></div>
-<div class="grid"><div class="card"><div class="eyebrow">Daily word conquest</div><div class="hero" style="margin-top:13px"><div class="ring" id="ring"><div class="ringin"><b id="pct">0%</b><small>OF 20,000</small></div></div><div><div class="metric" id="todayWords">0</div><div class="muted" style="font-size:11px">words written today</div><div class="progress"><span id="bar" style="width:0%"></span></div><div class="split"><span id="remaining">20,000 remaining</span><span id="goalLabel">Goal · 20,000</span></div></div></div><div class="section-head"><h2>Quick log</h2><span class="eyebrow">Add to today's total</span></div><div class="logrow"><input class="field" id="quickWords" type="number" min="1" placeholder="Word count (e.g. 2,500)"><button class="btn primary" id="quickAdd">+ Log</button></div><div style="margin-top:9px"><select class="field" id="quickBook"><option value="">Choose a book project</option></select></div></div>
+<div class="topline"><div><div class="eyebrow" id="dayLine">The work continues</div><h1>Writer's Dashboard</h1></div><span class="pill" id="todayDate"></span></div>
+<div class="grid"><div class="card"><div class="eyebrow">Daily word conquest</div><div class="hero" style="margin-top:13px"><div class="ring" id="ring"><div class="ringin"><b id="pct">0%</b><small id="ringGoal">OF 20,000</small></div></div><div><div class="metric" id="todayWords">0</div><div class="muted" style="font-size:11px">words written today</div><div class="progress"><span id="bar" style="width:0%"></span></div><div class="split"><span id="remaining">20,000 remaining</span><span id="goalLabel">Goal · 20,000</span></div></div></div><div class="section-head"><h2>Quick log</h2><span class="eyebrow">Add to today's total</span></div><div class="logrow"><input class="field" id="quickWords" type="number" min="1" placeholder="Word count (e.g. 2,500)"><button class="btn primary" id="quickAdd">+ Log</button></div><div style="margin-top:9px"><select class="field" id="quickBook"><option value="">Choose a book project</option></select></div></div>
 <div class="card"><div class="eyebrow">Momentum & metrics</div><div class="stats" style="margin-top:12px"><div class="stat"><small>Current streak</small><b id="streak">0 days</b></div><div class="stat"><small>This week</small><b id="weekWords">0</b></div><div class="stat"><small>This month</small><b id="monthWords">0</b></div><div class="stat"><small>Daily average</small><b id="average">0</b></div></div><div class="section-head"><h2>Thirty-day record</h2><span class="muted" style="font-size:10px">Crimson = goal reached</span></div><div class="heat" id="heat"></div><div class="split" style="margin-top:8px"><span>30 days ago</span><span>Today</span></div></div></div>
-<div class="section-head"><h2>Royalty & contracts</h2><span class="eyebrow">Portfolio overview</span></div><div class="stats"><div class="stat"><small>Total payouts logged</small><b id="paid">₦0</b></div><div class="stat"><small>Pending / expected</small><b id="pending">₦0</b></div><div class="stat"><small>Active contracts</small><b id="contracts">0</b></div><div class="stat"><small>Milestones ahead</small><b id="milestones">0</b></div></div>
+<div class="section-head"><h2>Royalty & contracts</h2><span class="eyebrow">Portfolio overview</span></div><div class="stats"><div class="stat"><small>Total payouts logged</small><b id="paid">$0</b></div><div class="stat"><small>Pending / expected</small><b id="pending">$0</b></div><div class="stat"><small>Active contracts</small><b id="contracts">0</b></div><div class="stat"><small>Milestones ahead</small><b id="milestones">0</b></div></div>
 <div class="section-head"><h2>Recent sessions</h2><button class="btn ghost" id="allSessions">View archive</button></div><div class="card" id="recent"></div>
 </section>
 <section id="vault" class="hidden"><div class="topline"><div><div class="eyebrow">The library of worlds</div><h1>Manuscript Vault</h1></div><button class="btn primary" id="newBook">+ New book</button></div><div class="books" id="bookList"></div></section>
-<section id="earnings" class="hidden"><div class="topline"><div><div class="eyebrow">The business of stories</div><h1>Deals & Earnings</h1></div><button class="btn primary" id="newPayout">+ Payout</button></div><div class="stats"><div class="stat"><small>Received</small><b id="earnPaid">₦0</b></div><div class="stat"><small>Pending</small><b id="earnPending">₦0</b></div></div><div class="card" style="margin-top:14px"><h2>Payout ledger</h2><div id="payoutList"></div></div></section>
-<section id="settings" class="hidden"><div class="topline"><div><div class="eyebrow">Your private workspace</div><h1>Settings</h1></div></div><div class="card"><h2>Daily target</h2><label class="muted">Daily word goal</label><input class="field" id="goalInput" type="number" min="1" value="20000" style="margin:8px 0 12px"><button class="btn primary" id="saveGoal">Save goal</button><p class="notice">Your data lives in this browser's IndexedDB on this device. Use Backup regularly to move your archive to another device. This app does not upload manuscripts to a server.</p></div></section>
+<section id="earnings" class="hidden"><div class="topline"><div><div class="eyebrow">The business of stories</div><h1>Deals & Earnings</h1></div><button class="btn primary" id="newPayout">+ Payout</button></div><div class="stats"><div class="stat"><small>Received</small><b id="earnPaid">$0</b></div><div class="stat"><small>Pending</small><b id="earnPending">$0</b></div></div><div class="card" style="margin-top:14px"><h2>Payout ledger</h2><div id="payoutList"></div></div></section>
+<section id="settings" class="hidden"><div class="topline"><div><div class="eyebrow">Your private workspace</div><h1>Settings</h1></div></div>
+<div class="stack">
+<div class="card" style="margin-top:0"><h2>Account</h2><p class="muted" id="acctLine" style="margin-top:0"></p><button class="btn ghost" id="signOutBtn">Sign out / switch account</button></div>
+<div class="card"><h2>Daily target</h2><label class="muted">Daily word goal</label><input class="field" id="goalInput" type="number" min="1" value="20000" style="margin:8px 0 12px"><button class="btn primary" id="saveGoal">Save goal</button><p class="notice">Each account has its own private archive, stored in this browser's IndexedDB on this device. Use Backup regularly to move your archive to another device. This app does not upload manuscripts to a server.</p></div>
+<div class="card"><h2>Change password</h2><div class="formgrid" style="grid-template-columns:1fr"><input class="field" id="pwOld" type="password" placeholder="Current password" autocomplete="current-password"><input class="field" id="pwNew" type="password" placeholder="New password (6+ characters)" autocomplete="new-password"><button class="btn" id="savePw">Update password</button></div></div>
+<div class="card" style="border-color:#5a2029"><h2 class="warn">Danger zone</h2><p class="notice" style="margin-top:0">Erases every book, chapter, session, deal and payout in this account. Export a backup first.</p><button class="btn ghost warn" id="wipeBtn">Erase all my data</button></div>
+</div></section>
 </main>
-<nav class="bottomnav"><button type="button" class="active" data-tab="dashboard" onclick="switchTab('dashboard')"><span>◈</span>Dashboard</button><button type="button" data-tab="vault" onclick="switchTab('vault')"><span>▤</span>Vault</button><button type="button" data-tab="earnings" onclick="switchTab('earnings')"><span>₦</span>Earnings</button><button type="button" data-tab="settings" onclick="switchTab('settings')"><span>⚙</span>Settings</button></nav>
+<nav class="bottomnav"><button type="button" class="active" data-tab="dashboard"><span>◈</span>Dashboard</button><button type="button" data-tab="vault"><span>▤</span>Vault</button><button type="button" data-tab="earnings"><span>$</span>Earnings</button><button type="button" data-tab="settings"><span>⚙</span>Settings</button></nav>
 <div class="modal hidden" id="modal"><div class="dialog"><div class="dialoghead"><h2 id="modalTitle">Create</h2><button class="btn ghost" id="closeModal">✕</button></div><div id="modalBody"></div></div></div>
 <script>
-const DB='zaheer-author-vault',VERSION=1;let db, data={books:[],sessions:[],chapters:[],payouts:[],contracts:[],settings:{goal:20000}};
-const $=id=>document.getElementById(id), today=()=>new Date().toLocaleDateString('en-CA'), fmt=n=>Number(n||0).toLocaleString(), money=n=>'₦'+fmt(n), uid=()=>crypto.randomUUID();
-function openDB(){return new Promise((res,rej)=>{let r=indexedDB.open(DB,VERSION);r.onupgradeneeded=()=>{let d=r.result;['books','sessions','chapters','payouts','contracts','settings'].forEach(s=>{if(!d.objectStoreNames.contains(s))d.createObjectStore(s,{keyPath:'id'})})};r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)})}
+const LEGACY='zaheer-author-vault',VERSION=1,STORES=['books','sessions','chapters','payouts','contracts','settings'];
+let db=null,user=null,users=ls_get('zx_users',[]),mode='login',data;
+const $=id=>document.getElementById(id),today=()=>new Date().toLocaleDateString('en-CA'),fmt=n=>Number(n||0).toLocaleString('en-US'),money=n=>'$'+Number(n||0).toLocaleString('en-US',{maximumFractionDigits:2}),uid=()=>crypto.randomUUID?crypto.randomUUID():Date.now().toString(36)+Math.random().toString(36).slice(2,10);
+function resetData(){data={books:[],sessions:[],chapters:[],payouts:[],contracts:[],settings:{goal:20000}}}resetData();
+
+/* ---------- storage helpers (same account system as the writing tracker) ---------- */
+function ls_get(k,d){try{const v=JSON.parse(localStorage.getItem(k));return v==null?d:v}catch(e){return d}}
+function ls_set(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){toast('Could not save: browser storage blocked or full','e');return false}}
+function storageOK(){try{localStorage.setItem('zx_t','1');const ok=localStorage.getItem('zx_t')==='1';localStorage.removeItem('zx_t');return ok}catch(e){return false}}
+function toast(m,t){const e=document.createElement('div');e.textContent=m;e.style.cssText='position:fixed;top:12px;left:50%;transform:translateX(-50%);z-index:100;max-width:92%;padding:12px 16px;border-radius:12px;font-size:12px;background:'+(t==='e'?'#450a0a':'#18181b')+';border:1px solid '+(t==='e'?'#dc2626':'#7f1d1d')+';color:#f4f4f5;box-shadow:0 10px 40px #000a';document.body.appendChild(e);setTimeout(()=>e.remove(),4200)}
+
+/* ---------- auth ---------- */
+const hex=b=>[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('');
+async function hash(pw,salt){
+  if(window.crypto&&crypto.subtle){
+    const k=await crypto.subtle.importKey('raw',new TextEncoder().encode(pw),'PBKDF2',false,['deriveBits']);
+    return hex(await crypto.subtle.deriveBits({name:'PBKDF2',salt:new TextEncoder().encode(salt),iterations:150000,hash:'SHA-256'},k,256));
+  }
+  return btoa(unescape(encodeURIComponent(salt+pw)));
+}
+function setMode(m){
+  mode=m;const s=m==='signup';
+  $('tLogin').classList.toggle('active',!s);$('tSignup').classList.toggle('active',s);
+  $('an').classList.toggle('hidden',!s);$('an').required=s;
+  $('authBtn').textContent=s?'Create account':'Log in';
+  $('ap').autocomplete=(s?'new':'current')+'-password';
+  let note='Accounts and data are stored on this device and browser only.';
+  if(!storageOK())note='<span class="warn">Your browser is blocking storage. Accounts and data cannot be saved. Open this site in a normal (non-private) Chrome or Safari tab.</span>';
+  else if(!s&&!users.length)note='No accounts saved in this browser yet. Tap Sign Up.<br>'+note;
+  $('gateNote').innerHTML=note;
+}
+async function signup(){
+  const name=$('an').value.trim(),id=$('au').value.trim().toLowerCase(),p=$('ap').value;
+  if(!name||!id)return toast('Please fill in every field','e');
+  if(p.length<6)return toast('Password needs 6+ characters','e');
+  users=ls_get('zx_users',[]);
+  if(users.some(u=>u.id===id)){setMode('login');return toast('That username already exists. Log in instead.','e')}
+  if(!storageOK())return toast('Your browser is blocking storage (private mode or in-app browser?). Open the site in Chrome/Safari normally and try again.','e');
+  try{
+    const salt=uid()+uid(),u={uid:uid(),name,id,salt,h:await hash(p,salt)};
+    users.push(u);
+    if(!ls_set('zx_users',users)||!ls_get('zx_users',[]).some(x=>x.id===id)){users.pop();return toast('Account could not be saved on this device','e')}
+    await enter(u);toast('Welcome, '+name);
+  }catch(err){toast('Could not create account: '+err.message,'e')}
+}
+async function login(){
+  users=ls_get('zx_users',[]);
+  const id=$('au').value.trim().toLowerCase(),u=users.find(x=>x.id===id);
+  if(!u)return toast(users.length?'Account not found. Check the username, or use Sign Up.':'No accounts saved in this browser. Accounts are stored per device/browser, so tap Sign Up here.','e');
+  try{
+    if(await hash($('ap').value,u.salt)!==u.h)return toast('Incorrect password','e');
+    await enter(u);
+  }catch(err){toast('Could not log in: '+err.message,'e')}
+}
+async function enter(u){
+  if(db){db.close();db=null}
+  db=await openDB('zx-vault-'+u.uid);
+  user=u;resetData();await load();
+  ls_set('zx_session',u.uid);
+  $('au').value='';$('ap').value='';$('an').value='';
+  $('acctLine').innerHTML='Signed in as <b style="color:#f4f4f5">'+esc(u.name)+'</b> ('+esc(u.id)+')';
+  document.body.classList.add('authed');
+  switchTab('dashboard');refresh();
+  legacyCheck();
+}
+function signout(){
+  ls_set('zx_session',null);user=null;if(db){db.close();db=null}resetData();closeM();
+  document.body.classList.remove('authed');users=ls_get('zx_users',[]);setMode('login');
+}
+$('tLogin').onclick=()=>setMode('login');$('tSignup').onclick=()=>setMode('signup');
+$('authForm').onsubmit=e=>{e.preventDefault();mode==='signup'?signup():login()};
+$('apt').onclick=()=>{const p=$('ap'),show=p.type==='password';p.type=show?'text':'password';$('apt').textContent=show?'Hide':'Show'};
+$('signOutBtn').onclick=signout;
+$('savePw').onclick=async()=>{
+  const o=$('pwOld').value,n=$('pwNew').value;
+  if(n.length<6)return toast('New password needs 6+ characters','e');
+  const list=ls_get('zx_users',[]),u=list.find(x=>x.uid===user.uid);
+  if(!u||await hash(o,u.salt)!==u.h)return toast('Current password is incorrect','e');
+  u.salt=uid()+uid();u.h=await hash(n,u.salt);
+  if(!ls_set('zx_users',list))return;
+  users=list;user=u;$('pwOld').value='';$('pwNew').value='';toast('Password updated');
+};
+$('wipeBtn').onclick=async()=>{
+  if(!confirm('Permanently erase all books, chapters, sessions, deals and payouts for this account?'))return;
+  await new Promise(res=>{const t=db.transaction(STORES,'readwrite');STORES.forEach(s=>t.objectStore(s).clear());t.oncomplete=res;t.onerror=res});
+  resetData();refresh();toast('Data erased');
+};
+
+/* ---------- IndexedDB (one private database per account) ---------- */
+function openDB(name){return new Promise((res,rej)=>{let r=indexedDB.open(name,VERSION);r.onupgradeneeded=()=>{let d=r.result;STORES.forEach(s=>{if(!d.objectStoreNames.contains(s))d.createObjectStore(s,{keyPath:'id'})})};r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error);r.onblocked=()=>rej(new Error('storage is blocked'))})}
 function all(s){return new Promise((res,rej)=>{let r=db.transaction(s).objectStore(s).getAll();r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)})}
 function put(s,v){return new Promise((res,rej)=>{let t=db.transaction(s,'readwrite');t.objectStore(s).put(v);t.oncomplete=()=>res();t.onerror=()=>rej(t.error)})}
-function del(s,id){return new Promise(res=>{let t=db.transaction(s,'readwrite');t.objectStore(s).delete(id);t.oncomplete=res})}
-async function load(){for(let s of ['books','sessions','chapters','payouts','contracts'])data[s]=await all(s);let st=await all('settings');if(st[0])data.settings=st[0];}
+function del(s,id){return new Promise(res=>{let t=db.transaction(s,'readwrite');t.objectStore(s).delete(id);t.oncomplete=res;t.onerror=res})}
+async function rm(s,id){await del(s,id);data[s]=data[s].filter(x=>x.id!==id)}
+async function load(){for(let s of ['books','sessions','chapters','payouts','contracts'])data[s]=await all(s);let st=await all('settings');if(st[0])data.settings=st[0]}
+
+/* import data saved by the old single-user version of this app */
+async function legacyCheck(){
+  if(ls_get('zx_legacy_done',false))return;
+  try{
+    if(indexedDB.databases){const l=await indexedDB.databases();if(!l.some(x=>x.name===LEGACY)){ls_set('zx_legacy_done',true);return}}
+    const old=await new Promise((res,rej)=>{const r=indexedDB.open(LEGACY);r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)});
+    const found={};let n=0;
+    for(const s of STORES){
+      found[s]=old.objectStoreNames.contains(s)?await new Promise(res=>{const q=old.transaction(s).objectStore(s).getAll();q.onsuccess=()=>res(q.result);q.onerror=()=>res([])}):[];
+      if(s!=='settings')n+=found[s].length;
+    }
+    old.close();
+    if(!n){ls_set('zx_legacy_done',true);return}
+    if(!confirm('Found '+n+' records saved on this device before accounts existed. Import them into this account?'))return;
+    for(const s of STORES)for(const x of found[s])await put(s,x);
+    ls_set('zx_legacy_done',true);await load();refresh();toast('Previous data imported');
+  }catch(e){}
+}
+
+/* ---------- helpers ---------- */
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function wordCount(s){return (s.trim().match(/\b[\p{L}\p{N}’'-]+\b/gu)||[]).length}
 function sumSessions(filter=()=>true){return data.sessions.filter(filter).reduce((a,x)=>a+x.words,0)}
-function day(s){return s.created.slice(0,10)}
-function refresh(){let t=today(),goal=Number(data.settings.goal||20000),w=sumSessions(s=>day(s)===t),p=Math.min(100,w/goal*100);$('todayWords').textContent=fmt(w);$('pct').textContent=Math.floor(p)+'%';$('ring').style.setProperty('--p',p+'%');$('bar').style.width=p+'%';$('remaining').textContent=fmt(Math.max(0,goal-w))+' remaining';$('goalLabel').textContent='Goal · '+fmt(goal);
-let start=new Date();start.setDate(start.getDate()-6);$('weekWords').textContent=fmt(sumSessions(s=>new Date(day(s))>=new Date(start.toDateString())));let m=t.slice(0,7);$('monthWords').textContent=fmt(sumSessions(s=>day(s).startsWith(m)));let days=new Set(data.sessions.filter(s=>s.words>0).map(day));let streak=0,d=new Date();while(days.has(d.toLocaleDateString('en-CA'))){streak++;d.setDate(d.getDate()-1)}$('streak').textContent=streak+' days';let unique=new Set(data.sessions.map(day));$('average').textContent=fmt(Math.round(sumSessions()/Math.max(1,unique.size)));
-$('heat').innerHTML='';for(let i=29;i>=0;i--){let x=new Date();x.setDate(x.getDate()-i);let k=x.toLocaleDateString('en-CA'),v=sumSessions(s=>day(s)===k),e=document.createElement('i');e.className=v>=goal?'hit':v>0?'mid':'';e.title=k+': '+fmt(v)+' words';$('heat').append(e)}
-let paid=data.payouts.filter(x=>x.status==='Paid').reduce((a,x)=>a+x.amount,0),pending=data.payouts.filter(x=>x.status!=='Paid').reduce((a,x)=>a+x.amount,0);$('paid').textContent=money(paid);$('pending').textContent=money(pending);$('contracts').textContent=data.contracts.filter(x=>x.status==='Active'||x.status==='Signed').length;$('milestones').textContent=data.contracts.filter(x=>x.date&&x.date>=t&&x.status!=='Completed').length;
-$('recent').innerHTML=data.sessions.slice().sort((a,b)=>b.created.localeCompare(a.created)).slice(0,5).map(s=>`<div class="ledger"><span>${esc(s.bookTitle||'Unassigned')}<br><small class="muted">${new Date(s.created).toLocaleString()}</small></span><b>+${fmt(s.words)}</b></div>`).join('')||'<div class="empty">No writing sessions yet. Begin with a quick log.</div>';
-$('todayDate').textContent=new Date().toLocaleDateString(undefined,{weekday:'short',day:'numeric',month:'short'});$('goalInput').value=goal;bookOptions();renderBooks();renderEarnings()}
-function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function day(s){return new Date(s.created).toLocaleDateString('en-CA')} /* local calendar day, not UTC */
+function resizeImg(file){return new Promise((res,rej)=>{const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const s=Math.min(1,600/im.width,900/im.height),c=document.createElement('canvas');c.width=Math.max(1,Math.round(im.width*s));c.height=Math.max(1,Math.round(im.height*s));const x=c.getContext('2d');x.fillStyle='#0a0a0c';x.fillRect(0,0,c.width,c.height);x.drawImage(im,0,0,c.width,c.height);res(c.toDataURL('image/jpeg',.85))};im.onerror=()=>rej(new Error('Could not read that image'));im.src=r.result};r.onerror=()=>rej(new Error('Could not read that file'));r.readAsDataURL(file)})}
+const b64=buf=>{let s='',u=new Uint8Array(buf);for(let i=0;i<u.length;i+=32768)s+=String.fromCharCode.apply(null,u.subarray(i,i+32768));return btoa(s)};
+const unb64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0)).buffer;
+
+function refresh(){
+  if(!user)return;
+  let t=today(),goal=Number(data.settings.goal||20000),w=sumSessions(s=>day(s)===t),p=Math.min(100,w/goal*100);
+  $('todayWords').textContent=fmt(w);$('pct').textContent=Math.floor(p)+'%';$('ring').style.setProperty('--p',p+'%');$('bar').style.width=p+'%';
+  $('ringGoal').textContent='OF '+fmt(goal);$('remaining').textContent=fmt(Math.max(0,goal-w))+' remaining';$('goalLabel').textContent='Goal · '+fmt(goal);
+  $('dayLine').textContent=new Date().toLocaleDateString('en-US',{weekday:'long'})+' · The work continues';
+  let ws=new Date();ws.setDate(ws.getDate()-6);let wk=ws.toLocaleDateString('en-CA');
+  $('weekWords').textContent=fmt(sumSessions(s=>day(s)>=wk));
+  let m=t.slice(0,7);$('monthWords').textContent=fmt(sumSessions(s=>day(s).startsWith(m)));
+  let days=new Set(data.sessions.filter(s=>s.words>0).map(day)),streak=0,d=new Date();
+  if(!days.has(d.toLocaleDateString('en-CA')))d.setDate(d.getDate()-1); /* a day without writing yet doesn't break the streak */
+  while(days.has(d.toLocaleDateString('en-CA'))){streak++;d.setDate(d.getDate()-1)}
+  $('streak').textContent=streak+(streak===1?' day':' days');
+  let unique=new Set(data.sessions.map(day));$('average').textContent=fmt(Math.round(sumSessions()/Math.max(1,unique.size)));
+  $('heat').innerHTML='';for(let i=29;i>=0;i--){let x=new Date();x.setDate(x.getDate()-i);let k=x.toLocaleDateString('en-CA'),v=sumSessions(s=>day(s)===k),e=document.createElement('i');e.className=v>=goal?'hit':v>0?'mid':'';e.title=k+': '+fmt(v)+' words';$('heat').append(e)}
+  let paid=data.payouts.filter(x=>x.status==='Paid').reduce((a,x)=>a+x.amount,0),pending=data.payouts.filter(x=>x.status!=='Paid').reduce((a,x)=>a+x.amount,0);
+  $('paid').textContent=money(paid);$('pending').textContent=money(pending);
+  $('contracts').textContent=data.contracts.filter(x=>x.status==='Active'||x.status==='Signed').length;
+  $('milestones').textContent=data.contracts.filter(x=>x.date&&x.date>=t&&x.status!=='Completed').length;
+  $('recent').innerHTML=data.sessions.slice().sort((a,b)=>b.created.localeCompare(a.created)).slice(0,5).map(s=>`<div class="ledger"><span>${esc(s.bookTitle||'Unassigned')}<br><small class="muted">${new Date(s.created).toLocaleString()}</small></span><span class="rowact"><b>+${fmt(s.words)}</b><button class="btn ghost mini" onclick="delSession('${s.id}')" aria-label="Delete log">🗑</button></span></div>`).join('')||'<div class="empty">No writing sessions yet. Begin with a quick log.</div>';
+  $('todayDate').textContent=new Date().toLocaleDateString(undefined,{weekday:'short',day:'numeric',month:'short'});
+  $('goalInput').value=goal;bookOptions();renderBooks();renderEarnings();
+}
 function bookOptions(){let v=$('quickBook').value;$('quickBook').innerHTML='<option value="">Choose a book project</option>'+data.books.map(b=>`<option value="${b.id}">${esc(b.title)}</option>`).join('');$('quickBook').value=v}
 function modal(title,html){$('modalTitle').textContent=title;$('modalBody').innerHTML=html;$('modal').classList.remove('hidden')}
-function close(){ $('modal').classList.add('hidden')}
-async function addSession(words,bookId='',source='Quick log'){if(!words||words<1)return alert('Enter a valid word count.');let b=data.books.find(x=>x.id===bookId);let s={id:uid(),words:Math.floor(words),bookId,bookTitle:b?.title||'Unassigned',source,created:new Date().toISOString()};await put('sessions',s);data.sessions.push(s);refresh()}
+function closeM(){$('modal').classList.add('hidden')}
+async function addSession(words,bookId='',source='Quick log'){if(!words||words<1)return alert('Enter a valid word count.');let b=data.books.find(x=>x.id===bookId);let s={id:uid(),words:Math.floor(words),bookId,bookTitle:b?.title||'Unassigned',source,created:new Date().toISOString()};await put('sessions',s);data.sessions.push(s);refresh();toast('+'+fmt(s.words)+' words logged')}
 $('quickAdd').onclick=async()=>{await addSession(Number($('quickWords').value),$('quickBook').value);$('quickWords').value=''};
-function renderBooks(){$('bookList').innerHTML=data.books.map(b=>`<article class="book"><div class="cover" style="${b.cover?'background-image:linear-gradient(#0005,#0008),url('+JSON.stringify(b.cover)+')': ''}"><span>${esc(b.title)}</span></div><div class="bookbody"><span class="book-title">${esc(b.title)}</span><small>${esc(b.genre||'Uncategorised')} · ${esc(b.status||'Drafting')}</small><div style="margin-top:8px"><span class="tag">${fmt(sumSessions(s=>s.bookId===b.id))} words</span></div><div class="bookactions"><button class="btn ghost" onclick="viewBook('${b.id}')">Open</button><button class="btn ghost" onclick="editBook('${b.id}')">Edit</button></div></div></article>`).join('')||'<div class="empty full">Your shelf is waiting for its first story.</div>'}
-function bookForm(b={}){modal(b.id?'Edit book':'New book',`<form id="bookForm" class="formgrid"><label>Book title<input class="field" name="title" required value="${esc(b.title||'')}"></label><label>Genre / tropes<input class="field" name="genre" value="${esc(b.genre||'')}" placeholder="Dark romance, fantasy…"></label><label>Target word count<input class="field" name="target" type="number" value="${b.target||100000}"></label><label>Status<select class="field" name="status">${['Drafting','Completed','Submitted','Under Review','Contracted','Live'].map(x=>`<option ${b.status===x?'selected':''}>${x}</option>`).join('')}</select></label><label>Platform / live link<input class="field" name="link" type="url" value="${esc(b.link||'')}" placeholder="https://…"></label><label>Cover image<input class="field" name="cover" type="file" accept="image/*"></label><label class="full">Synopsis / notes<textarea class="field" name="notes">${esc(b.notes||'')}</textarea></label><button class="btn primary full">Save book</button></form>`);$('bookForm').onsubmit=async e=>{e.preventDefault();let f=new FormData(e.target),cover=b.cover||'';let file=e.target.cover.files[0];if(file)cover=await new Promise(r=>{let rd=new FileReader();rd.onload=()=>r(rd.result);rd.readAsDataURL(file)});let v={id:b.id||uid(),title:f.get('title'),genre:f.get('genre'),target:Number(f.get('target')),status:f.get('status'),link:f.get('link'),cover,notes:f.get('notes')};await put('books',v);let i=data.books.findIndex(x=>x.id===v.id);i<0?data.books.push(v):data.books[i]=v;close();refresh()}}
+async function delSession(id){if(!confirm('Remove this writing log?'))return;await rm('sessions',id);refresh()}
+
+/* ---------- books ---------- */
+function renderBooks(){$('bookList').innerHTML=data.books.map(b=>`<article class="book"><div class="cover" style="${b.cover?"background-image:linear-gradient(#0005,#0008),url('"+b.cover+"')":''}"><span>${esc(b.title)}</span></div><div class="bookbody"><span class="book-title">${esc(b.title)}</span><small>${esc(b.genre||'Uncategorised')} · ${esc(b.status||'Drafting')}</small><div style="margin-top:8px"><span class="tag">${fmt(sumSessions(s=>s.bookId===b.id))} words</span></div><div class="bookactions"><button class="btn ghost" onclick="viewBook('${b.id}')">Open</button><button class="btn ghost" onclick="editBook('${b.id}')">Edit</button></div></div></article>`).join('')||'<div class="empty full">Your shelf is waiting for its first story.</div>'}
+function bookForm(b={}){
+  modal(b.id?'Edit book':'New book',`<form id="bookForm" class="formgrid"><label>Book title<input class="field" name="title" required value="${esc(b.title||'')}"></label><label>Genre / tropes<input class="field" name="genre" value="${esc(b.genre||'')}" placeholder="Dark romance, fantasy…"></label><label>Target word count<input class="field" name="target" type="number" value="${b.target||100000}"></label><label>Status<select class="field" name="status">${['Drafting','Completed','Submitted','Under Review','Contracted','Live'].map(x=>`<option ${b.status===x?'selected':''}>${x}</option>`).join('')}</select></label><label>Platform / live link<input class="field" name="link" type="url" value="${esc(b.link||'')}" placeholder="https://…"></label><label>Cover image${b.cover?' (leave empty to keep current)':''}<input class="field" name="cover" type="file" accept="image/*"></label><label class="full">Synopsis / notes<textarea class="field" name="notes">${esc(b.notes||'')}</textarea></label><button class="btn primary full">Save book</button>${b.id?'<button type="button" class="btn ghost warn full" id="delBookBtn">Delete this book</button>':''}</form>`);
+  if(b.id)$('delBookBtn').onclick=()=>delBook(b.id);
+  $('bookForm').onsubmit=async e=>{
+    e.preventDefault();let f=new FormData(e.target),cover=b.cover||'',file=e.target.cover.files[0];
+    try{if(file)cover=await resizeImg(file)}catch(err){return toast(err.message,'e')}
+    let v={id:b.id||uid(),title:f.get('title'),genre:f.get('genre'),target:Number(f.get('target'))||100000,status:f.get('status'),link:f.get('link'),cover,notes:f.get('notes')};
+    await put('books',v);let i=data.books.findIndex(x=>x.id===v.id);i<0?data.books.push(v):data.books[i]=v;closeM();refresh();
+  }
+}
 function editBook(id){bookForm(data.books.find(b=>b.id===id))}
-function viewBook(id){let b=data.books.find(x=>x.id===id),ch=data.chapters.filter(x=>x.bookId===id),co=data.contracts.filter(x=>x.bookId===id),pay=data.payouts.filter(x=>x.bookId===id);modal(b.title,`<p class="muted">${esc(b.genre||'')} · ${esc(b.status)} · ${fmt(sumSessions(s=>s.bookId===id))} words / ${fmt(b.target)} target</p><p>${esc(b.notes||'')}</p><div class="actions" style="flex-wrap:wrap;margin:12px 0"><button class="btn primary" id="addChapter">+ Add chapter</button><button class="btn" id="addContract">+ Deal / contract</button><button class="btn" id="addBookPayout">+ Payout</button><button class="btn ghost" id="exportBook">Export book</button></div><h3>Chapters & drafts</h3><div id="chapterRows">${ch.map(c=>`<div class="ledger"><span>${esc(c.title)}<br><small class="muted">${fmt(c.words)} words · ${new Date(c.created).toLocaleDateString()}</small></span><span><button class="btn ghost" onclick="readChapter('${c.id}')">Read</button> <button class="btn ghost" onclick="exportChapter('${c.id}')">Export</button></span></div>`).join('')||'<p class="muted">No chapters archived.</p>'}</div><h3 style="margin-top:18px">Contracts</h3>${co.map(c=>`<div class="ledger"><span>${esc(c.platform)} · ${esc(c.type)}<br><small class="muted">${esc(c.status)} · milestone ${esc(c.date||'—')}</small></span><b>${esc(c.exclusivity)}</b></div>`).join('')||'<p class="muted">No deals recorded.</p>'}<h3 style="margin-top:18px">Payouts</h3>${pay.map(p=>`<div class="ledger"><span>${esc(p.platform)} · ${esc(p.date)}<br><small class="muted">${esc(p.status)}</small></span><b>${money(p.amount)}</b></div>`).join('')||'<p class="muted">No payouts recorded.</p>'}<p class="notice">${b.link?'Live link: <a style="color:#f87171" target="_blank" href="'+esc(b.link)+'">Open platform page</a>':''}</p>`);$('addChapter').onclick=()=>chapterForm(id);$('addContract').onclick=()=>contractForm(id);$('addBookPayout').onclick=()=>payoutForm(id);$('exportBook').onclick=()=>{let parts=data.chapters.filter(c=>c.bookId===id).sort((a,b)=>a.created.localeCompare(b.created)).map(c=>'\\n\\n'+c.title+'\\n\\n'+(c.body||'[Uploaded file: '+c.fileName+']'));download((b.title||'manuscript')+'.txt',new Blob([b.title+'\\n'+parts.join('')],{type:'text/plain'}))}}
-function chapterForm(bookId){modal('Archive a chapter',`<form id="chapterForm" class="formgrid"><label>Chapter title<input class="field" name="title" required placeholder="Chapter 01 — …"></label><label>Upload draft (.txt, .md, .docx)<input class="field" name="file" type="file" accept=".txt,.md,.docx"></label><label class="full">Or paste / write chapter<textarea class="field" name="body" rows="10" placeholder="Paste your chapter here…"></textarea></label><button class="btn primary full">Save chapter & count words</button></form><p class="notice">Text and Markdown are counted exactly. DOCX is stored as an archive file; its word count is read when the browser supports extraction, otherwise paste its text below for an accurate count.</p>`);$('chapterForm').onsubmit=async e=>{e.preventDefault();let f=new FormData(e.target),file=e.target.file.files[0],body=f.get('body')||'',fileData=null,fileName='';if(file){fileName=file.name;if(file.name.toLowerCase().endsWith('.docx')){fileData=await file.arrayBuffer()}else body=await file.text()}let words=wordCount(body);if(!body&&file?.name.toLowerCase().endsWith('.docx')){alert('DOCX file retained, but exact counting requires pasted chapter text in this version. Paste its text in the chapter field and save again.');return}let c={id:uid(),bookId,title:f.get('title'),body,fileData,fileName,words,created:new Date().toISOString()};await put('chapters',c);data.chapters.push(c);if(words)await addSession(words,bookId,'Chapter: '+c.title);viewBook(bookId)}}
+async function delBook(id){
+  if(!confirm('Delete this book with all its chapters, deals and payouts? Words already logged stay in your history.'))return;
+  for(const s of ['chapters','contracts','payouts'])for(const x of data[s].filter(x=>x.bookId===id))await rm(s,x.id);
+  await rm('books',id);closeM();refresh();
+}
+function viewBook(id){
+  let b=data.books.find(x=>x.id===id);if(!b)return closeM();
+  let ch=data.chapters.filter(x=>x.bookId===id),co=data.contracts.filter(x=>x.bookId===id),pay=data.payouts.filter(x=>x.bookId===id);
+  modal(b.title,`<p class="muted">${esc(b.genre||'')} · ${esc(b.status)} · ${fmt(sumSessions(s=>s.bookId===id))} words / ${fmt(b.target)} target</p><p>${esc(b.notes||'')}</p><div class="actions" style="flex-wrap:wrap;margin:12px 0"><button class="btn primary" id="addChapter">+ Add chapter</button><button class="btn" id="addContract">+ Deal / contract</button><button class="btn" id="addBookPayout">+ Payout</button><button class="btn ghost" id="exportBook">Export book</button></div><h3>Chapters & drafts</h3><div id="chapterRows">${ch.map(c=>`<div class="ledger"><span>${esc(c.title)}<br><small class="muted">${fmt(c.words)} words · ${new Date(c.created).toLocaleDateString()}</small></span><span class="rowact"><button class="btn ghost mini" onclick="readChapter('${c.id}')">Read</button><button class="btn ghost mini" onclick="exportChapter('${c.id}')">Export</button><button class="btn ghost mini" onclick="delChapter('${c.id}','${id}')" aria-label="Delete chapter">🗑</button></span></div>`).join('')||'<p class="muted">No chapters archived.</p>'}</div><h3 style="margin-top:18px">Contracts</h3>${co.map(c=>`<div class="ledger"><span>${esc(c.platform)} · ${esc(c.type)}<br><small class="muted">${esc(c.status)} · milestone ${esc(c.date||'—')}${c.bonus?' · bonus '+money(c.bonus):''}${c.split?' · '+c.split+'% royalty':''}</small></span><span class="rowact"><b>${esc(c.exclusivity)}</b><button class="btn ghost mini" onclick="delContract('${c.id}','${id}')" aria-label="Delete deal">🗑</button></span></div>`).join('')||'<p class="muted">No deals recorded.</p>'}<h3 style="margin-top:18px">Payouts</h3>${pay.map(p=>`<div class="ledger"><span>${esc(p.platform)} · ${esc(p.date)}<br><small class="muted">${esc(p.notes||'')}</small></span><span class="rowact"><b>${money(p.amount)}</b><button class="btn ghost mini" onclick="cyclePayout('${p.id}','${id}')">${esc(p.status)}</button><button class="btn ghost mini" onclick="delPayout('${p.id}','${id}')" aria-label="Delete payout">🗑</button></span></div>`).join('')||'<p class="muted">No payouts recorded.</p>'}<p class="notice">${b.link?'Live link: <a style="color:#f87171" target="_blank" rel="noopener" href="'+esc(b.link)+'">Open platform page</a>':''}</p>`);
+  $('addChapter').onclick=()=>chapterForm(id);$('addContract').onclick=()=>contractForm(id);$('addBookPayout').onclick=()=>payoutForm(id);
+  $('exportBook').onclick=()=>{let parts=data.chapters.filter(c=>c.bookId===id).sort((a,b)=>a.created.localeCompare(b.created)).map(c=>'\n\n'+c.title+'\n\n'+(c.body||'[Uploaded file: '+c.fileName+']'));download((b.title||'manuscript').replace(/[^\w\- ]+/g,'').trim()+'.txt',new Blob([b.title+'\n'+parts.join('')],{type:'text/plain'}))}
+}
+function chapterForm(bookId){
+  modal('Archive a chapter',`<form id="chapterForm" class="formgrid"><label>Chapter title<input class="field" name="title" required placeholder="Chapter 01 — …"></label><label>Upload draft (.txt, .md, .docx)<input class="field" name="file" type="file" accept=".txt,.md,.docx"></label><label class="full">Or paste / write chapter<textarea class="field" name="body" rows="10" placeholder="Paste your chapter here…"></textarea></label><button class="btn primary full">Save chapter & count words</button></form><p class="notice">Text and Markdown are counted exactly. DOCX is stored as an archive file; its word count is read when the browser supports extraction, otherwise paste its text below for an accurate count.</p>`);
+  $('chapterForm').onsubmit=async e=>{
+    e.preventDefault();let f=new FormData(e.target),file=e.target.file.files[0],body=f.get('body')||'',fileData=null,fileName='';
+    if(file){fileName=file.name;if(file.name.toLowerCase().endsWith('.docx')){fileData=await file.arrayBuffer()}else body=await file.text()}
+    let words=wordCount(body);
+    if(!body&&file?.name.toLowerCase().endsWith('.docx')){alert('DOCX file retained, but exact counting requires pasted chapter text in this version. Paste its text in the chapter field and save again.');return}
+    let c={id:uid(),bookId,title:f.get('title'),body,fileData,fileName,words,created:new Date().toISOString()};
+    await put('chapters',c);data.chapters.push(c);if(words)await addSession(words,bookId,'Chapter: '+c.title);viewBook(bookId);
+  }
+}
 function readChapter(id){let c=data.chapters.find(x=>x.id===id);modal(c.title,`<p class="muted">${fmt(c.words)} words · ${new Date(c.created).toLocaleString()}</p><div class="reader">${esc(c.body||'This chapter is stored as an uploaded document. Use Export to download the original file.')}</div><button class="btn primary" style="margin-top:14px" onclick="exportChapter('${id}')">Download chapter</button>`)}
-function download(name,blob){let a=document.createElement('a'),u=URL.createObjectURL(blob);a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)}
+function download(name,blob){let a=document.createElement('a'),u=URL.createObjectURL(blob);a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1000)}
 function exportChapter(id){let c=data.chapters.find(x=>x.id===id);if(c.fileData){download(c.fileName||'chapter.docx',new Blob([c.fileData]))}else download((c.title||'chapter')+'.txt',new Blob([c.body||''],{type:'text/plain'}))}
-function contractForm(bookId){modal('Add platform deal',`<form id="contractForm" class="formgrid"><label>Platform<input class="field" name="platform" required placeholder="Pocket FM, GoodNovel…"></label><label>Contract type<input class="field" name="type" placeholder="Gold / Audio / Serialization"></label><label>Exclusivity<select class="field" name="exclusivity"><option>Exclusive</option><option>Non-Exclusive</option><option>Not specified</option></select></label><label>Status<select class="field" name="status"><option>Pitching</option><option>Submitted</option><option>Pending Approval</option><option>Active</option><option>Signed</option><option>Completed</option></select></label><label>Signed date<input class="field" name="signed" type="date"></label><label>Milestone date<input class="field" name="date" type="date"></label><label>Bonus / guarantee<input class="field" name="bonus" type="number" min="0"></label><label>Royalty split (%)<input class="field" name="split" type="number" min="0" max="100"></label><button class="btn primary full">Save contract</button></form>`);$('contractForm').onsubmit=async e=>{e.preventDefault();let f=new FormData(e.target),c={id:uid(),bookId,platform:f.get('platform'),type:f.get('type'),exclusivity:f.get('exclusivity'),status:f.get('status'),signed:f.get('signed'),date:f.get('date'),bonus:Number(f.get('bonus')),split:Number(f.get('split'))};await put('contracts',c);data.contracts.push(c);viewBook(bookId);refresh()}}
-function payoutForm(bookId=''){modal('Log a payout',`<form id="payoutForm" class="formgrid"><label>Book<select class="field" name="bookId">${data.books.map(b=>`<option value="${b.id}" ${b.id===bookId?'selected':''}>${esc(b.title)}</option>`).join('')}</select></label><label>Platform<input class="field" name="platform" required placeholder="Platform name"></label><label>Amount<input class="field" name="amount" type="number" min="0" step=".01" required></label><label>Date<input class="field" name="date" type="date" value="${today()}"></label><label>Status<select class="field" name="status"><option>Pending</option><option>Approved</option><option>Paid</option></select></label><label>Notes<input class="field" name="notes"></label><button class="btn primary full">Save payout</button></form>`);$('payoutForm').onsubmit=async e=>{e.preventDefault();let f=new FormData(e.target),p={id:uid(),bookId:f.get('bookId'),platform:f.get('platform'),amount:Number(f.get('amount')),date:f.get('date'),status:f.get('status'),notes:f.get('notes')};await put('payouts',p);data.payouts.push(p);close();refresh()}}
-$('newPayout').onclick=()=>payoutForm();function renderEarnings(){let paid=data.payouts.filter(x=>x.status==='Paid').reduce((a,x)=>a+x.amount,0),pend=data.payouts.filter(x=>x.status!=='Paid').reduce((a,x)=>a+x.amount,0);$('earnPaid').textContent=money(paid);$('earnPending').textContent=money(pend);$('payoutList').innerHTML=data.payouts.slice().sort((a,b)=>b.date.localeCompare(a.date)).map(p=>`<div class="ledger"><span>${esc(p.platform)} · ${esc(p.date)}<br><small class="muted">${esc(data.books.find(b=>b.id===p.bookId)?.title||'Unassigned')} · ${esc(p.status)}</small></span><b>${money(p.amount)}</b></div>`).join('')||'<div class="empty">No payout records yet.</div>'}
-$('newBook').onclick=()=>bookForm();$('closeModal').onclick=close;$('modal').onclick=e=>{if(e.target===$('modal'))close()};$('allSessions').onclick=()=>switchTab('vault');
+async function delChapter(cid,bid){if(!confirm('Delete this chapter? Words already logged stay in your history.'))return;await rm('chapters',cid);refresh();viewBook(bid)}
+
+/* ---------- contracts & payouts ---------- */
+function contractForm(bookId){
+  modal('Add platform deal',`<form id="contractForm" class="formgrid"><label>Platform<input class="field" name="platform" required placeholder="Pocket FM, GoodNovel…"></label><label>Contract type<input class="field" name="type" placeholder="Gold / Audio / Serialization"></label><label>Exclusivity<select class="field" name="exclusivity"><option>Exclusive</option><option>Non-Exclusive</option><option>Not specified</option></select></label><label>Status<select class="field" name="status"><option>Pitching</option><option>Submitted</option><option>Pending Approval</option><option>Active</option><option>Signed</option><option>Completed</option></select></label><label>Signed date<input class="field" name="signed" type="date"></label><label>Milestone date<input class="field" name="date" type="date"></label><label>Bonus / guarantee ($)<input class="field" name="bonus" type="number" min="0" step=".01"></label><label>Royalty split (%)<input class="field" name="split" type="number" min="0" max="100"></label><button class="btn primary full">Save contract</button></form>`);
+  $('contractForm').onsubmit=async e=>{e.preventDefault();let f=new FormData(e.target),c={id:uid(),bookId,platform:f.get('platform'),type:f.get('type'),exclusivity:f.get('exclusivity'),status:f.get('status'),signed:f.get('signed'),date:f.get('date'),bonus:Number(f.get('bonus')),split:Number(f.get('split'))};await put('contracts',c);data.contracts.push(c);viewBook(bookId);refresh()}
+}
+async function delContract(cid,bid){if(!confirm('Delete this deal?'))return;await rm('contracts',cid);refresh();viewBook(bid)}
+function payoutForm(bookId=''){
+  if(!data.books.length)return alert('Add a book in the Vault first.');
+  modal('Log a payout',`<form id="payoutForm" class="formgrid"><label>Book<select class="field" name="bookId">${data.books.map(b=>`<option value="${b.id}" ${b.id===bookId?'selected':''}>${esc(b.title)}</option>`).join('')}</select></label><label>Platform<input class="field" name="platform" required placeholder="Platform name"></label><label>Amount ($)<input class="field" name="amount" type="number" min="0" step=".01" required></label><label>Date<input class="field" name="date" type="date" value="${today()}"></label><label>Status<select class="field" name="status"><option>Pending</option><option>Approved</option><option>Paid</option></select></label><label>Notes<input class="field" name="notes"></label><button class="btn primary full">Save payout</button></form>`);
+  $('payoutForm').onsubmit=async e=>{e.preventDefault();let f=new FormData(e.target),p={id:uid(),bookId:f.get('bookId'),platform:f.get('platform'),amount:Number(f.get('amount')),date:f.get('date')||today(),status:f.get('status'),notes:f.get('notes')};await put('payouts',p);data.payouts.push(p);closeM();refresh()}
+}
+async function cyclePayout(id,bid){const p=data.payouts.find(x=>x.id===id);if(!p)return;const o=['Pending','Approved','Paid'];p.status=o[(o.indexOf(p.status)+1)%3];await put('payouts',p);refresh();if(bid)viewBook(bid)}
+async function delPayout(id,bid){if(!confirm('Delete this payout record?'))return;await rm('payouts',id);refresh();if(bid)viewBook(bid)}
+$('newPayout').onclick=()=>payoutForm();
+function renderEarnings(){
+  let paid=data.payouts.filter(x=>x.status==='Paid').reduce((a,x)=>a+x.amount,0),pend=data.payouts.filter(x=>x.status!=='Paid').reduce((a,x)=>a+x.amount,0);
+  $('earnPaid').textContent=money(paid);$('earnPending').textContent=money(pend);
+  $('payoutList').innerHTML=data.payouts.slice().sort((a,b)=>(b.date||'').localeCompare(a.date||'')).map(p=>`<div class="ledger"><span>${esc(p.platform)} · ${esc(p.date)}<br><small class="muted">${esc(data.books.find(b=>b.id===p.bookId)?.title||'Unassigned')}${p.notes?' · '+esc(p.notes):''}</small></span><span class="rowact"><b>${money(p.amount)}</b><button class="btn ghost mini" onclick="cyclePayout('${p.id}','')" title="Tap to change status">${esc(p.status)}</button><button class="btn ghost mini" onclick="delPayout('${p.id}','')" aria-label="Delete payout">🗑</button></span></div>`).join('')||'<div class="empty">No payout records yet.</div>';
+}
+
+/* ---------- navigation, goal, backup ---------- */
+$('newBook').onclick=()=>bookForm();$('closeModal').onclick=closeM;$('modal').onclick=e=>{if(e.target===$('modal'))closeM()};$('allSessions').onclick=()=>switchTab('vault');
 function switchTab(tab){
   const allowed=['dashboard','vault','earnings','settings'];
-  if(!allowed.includes(tab)) return;
-  document.querySelectorAll('main section[id]').forEach(section=>{
-    section.classList.toggle('hidden', section.id !== tab);
-    section.setAttribute('aria-hidden', section.id !== tab ? 'true' : 'false');
-  });
-  document.querySelectorAll('.bottomnav button[data-tab]').forEach(button=>{
-    const active=button.dataset.tab===tab;
-    button.classList.toggle('active',active);
-    button.setAttribute('aria-current',active?'page':'false');
-  });
+  if(!allowed.includes(tab))return;
+  document.querySelectorAll('main section[id]').forEach(section=>{section.classList.toggle('hidden',section.id!==tab);section.setAttribute('aria-hidden',section.id!==tab?'true':'false')});
+  document.querySelectorAll('.bottomnav button[data-tab]').forEach(button=>{const active=button.dataset.tab===tab;button.classList.toggle('active',active);button.setAttribute('aria-current',active?'page':'false')});
   window.scrollTo({top:0,behavior:'smooth'});
 }
 window.switchTab=switchTab;
-document.querySelectorAll('.bottomnav button').forEach(b=>b.onclick=()=>switchTab(b.dataset.tab));$('saveGoal').onclick=async()=>{data.settings={id:'main',goal:Math.max(1,Number($('goalInput').value)||20000)};await put('settings',data.settings);refresh()};
-$('backupBtn').onclick=()=>{let backup={format:'zaheer-vault-backup',version:1,exportedAt:new Date().toISOString(),data};download('zaheer-vault-backup-'+today()+'.json',new Blob([JSON.stringify(backup)],{type:'application/json'}))};$('importBtn').onclick=()=>$('importFile').click();$('importFile').onchange=async e=>{let f=e.target.files[0];if(!f)return;try{let b=JSON.parse(await f.text());if(b.format!=='zaheer-vault-backup')throw Error('Not a ZAHEER backup');if(!confirm('Restore backup? Existing records with matching IDs will be replaced.'))return;for(let s of ['books','sessions','chapters','payouts','contracts'])for(let x of b.data[s]||[])await put(s,x);if(b.data.settings)await put('settings',{...b.data.settings,id:'main'});await load();refresh();alert('Archive restored.')}catch(err){alert('Could not restore: '+err.message)}e.target.value=''};
-(async()=>{db=await openDB();await load();refresh()})().catch(e=>alert('Storage could not be opened: '+e.message));
+document.querySelectorAll('.bottomnav button').forEach(b=>b.onclick=()=>switchTab(b.dataset.tab));
+$('saveGoal').onclick=async()=>{data.settings={id:'main',goal:Math.max(1,Number($('goalInput').value)||20000)};await put('settings',data.settings);refresh();toast('Goal saved')};
+$('backupBtn').onclick=()=>{
+  const copy={...data,chapters:data.chapters.map(c=>({...c,fileData:c.fileData?b64(c.fileData):null}))};
+  let backup={format:'zx-vault-backup',version:2,exportedAt:new Date().toISOString(),data:copy};
+  download('zx-archives-vault-backup-'+today()+'.json',new Blob([JSON.stringify(backup)],{type:'application/json'}));toast('Backup downloaded');
+};
+$('importBtn').onclick=()=>$('importFile').click();
+$('importFile').onchange=async e=>{
+  let f=e.target.files[0];if(!f)return;
+  try{
+    let b=JSON.parse(await f.text());
+    if(!['zx-vault-backup','zaheer-vault-backup'].includes(b.format)||!b.data)throw Error('Not a ZX ARCHIVES vault backup');
+    if(!confirm('Restore backup? Existing records with matching IDs will be replaced.'))return;
+    for(let s of ['books','sessions','chapters','payouts','contracts'])for(let x of b.data[s]||[]){
+      if(s==='chapters'){if(typeof x.fileData==='string'&&x.fileData)x.fileData=unb64(x.fileData);else x.fileData=null}
+      await put(s,x);
+    }
+    if(b.data.settings)await put('settings',{...b.data.settings,id:'main'});
+    await load();refresh();toast('Archive restored');
+  }catch(err){alert('Could not restore: '+err.message)}
+  e.target.value='';
+};
+
+/* ---------- boot ---------- */
+(async()=>{
+  setMode(users.length?'login':'signup');
+  const u=users.find(x=>x.uid===ls_get('zx_session',null));
+  if(u)await enter(u);
+})().catch(e=>alert('Storage could not be opened: '+e.message));
 </script></body></html>
