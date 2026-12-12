@@ -139,7 +139,7 @@ function all(s){return new Promise((res,rej)=>{let r=db.transaction(s).objectSto
 function put(s,v){return new Promise((res,rej)=>{let t=db.transaction(s,'readwrite');t.objectStore(s).put(v);t.oncomplete=()=>res();t.onerror=()=>rej(t.error)})}
 function del(s,id){return new Promise(res=>{let t=db.transaction(s,'readwrite');t.objectStore(s).delete(id);t.oncomplete=res;t.onerror=res})}
 async function rm(s,id){await del(s,id);data[s]=data[s].filter(x=>x.id!==id)}
-async function load(){for(let s of ['books','sessions','chapters','payouts','contracts'])data[s]=await all(s);let st=await all('settings');if(st[0])data.settings=st[0]}
+async function load(){for(let s of ['books','sessions','chapters','payouts','contracts'])data[s]=await all(s);data.chapters.sort(chSort);let st=await all('settings');if(st[0])data.settings=st[0]}
 
 /* import data saved by the old single-user version of this app */
 async function legacyCheck(){
@@ -169,6 +169,8 @@ function resizeImg(file){return new Promise((res,rej)=>{const r=new FileReader()
 const b64=buf=>{let s='',u=new Uint8Array(buf);for(let i=0;i<u.length;i+=32768)s+=String.fromCharCode.apply(null,u.subarray(i,i+32768));return btoa(s)};
 const unb64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0)).buffer;
 
+function chNum(t){const m=String(t||'').match(/\d+/);return m?parseInt(m[0],10):Infinity}
+function chSort(a,b){const x=chNum(a.title),y=chNum(b.title);if(x!==y)return x<y?-1:1;return (a.created||'').localeCompare(b.created||'')}
 function refresh(){
   if(!user)return;
   let t=today(),goal=Number(data.settings.goal||20000),w=sumSessions(s=>day(s)===t),p=Math.min(100,w/goal*100);
@@ -220,10 +222,10 @@ async function delBook(id){
 }
 function viewBook(id){
   let b=data.books.find(x=>x.id===id);if(!b)return closeM();
-  let ch=data.chapters.filter(x=>x.bookId===id),co=data.contracts.filter(x=>x.bookId===id),pay=data.payouts.filter(x=>x.bookId===id);
+  let ch=data.chapters.filter(x=>x.bookId===id).sort(chSort),co=data.contracts.filter(x=>x.bookId===id),pay=data.payouts.filter(x=>x.bookId===id);
   modal(b.title,`<p class="muted">${esc(b.genre||'')} · ${esc(b.status)} · ${fmt(sumSessions(s=>s.bookId===id))} words / ${fmt(b.target)} target</p><p>${esc(b.notes||'')}</p><div class="actions" style="flex-wrap:wrap;margin:12px 0"><button class="btn primary" id="addChapter">+ Add chapter</button><button class="btn" id="addContract">+ Deal / contract</button><button class="btn" id="addBookPayout">+ Payout</button><button class="btn ghost" id="exportBook">Export book</button></div><h3>Chapters & drafts</h3><div id="chapterRows">${ch.map(c=>`<div class="ledger"><span>${esc(c.title)}<br><small class="muted">${fmt(c.words)} words · ${new Date(c.created).toLocaleDateString()}</small></span><span class="rowact"><button class="btn ghost mini" onclick="readChapter('${c.id}')">Read</button><button class="btn ghost mini" onclick="chapterForm('${id}','${c.id}')">Edit</button><button class="btn ghost mini" onclick="exportChapter('${c.id}')">Export</button><button class="btn ghost mini" onclick="delChapter('${c.id}','${id}')" aria-label="Delete chapter">🗑</button></span></div>`).join('')||'<p class="muted">No chapters archived.</p>'}</div><h3 style="margin-top:18px">Contracts</h3>${co.map(c=>`<div class="ledger"><span>${esc(c.platform)} · ${esc(c.type)}<br><small class="muted">${esc(c.status)} · milestone ${esc(c.date||'—')}${c.bonus?' · bonus '+money(c.bonus):''}${c.split?' · '+c.split+'% royalty':''}</small></span><span class="rowact"><b>${esc(c.exclusivity)}</b><button class="btn ghost mini" onclick="delContract('${c.id}','${id}')" aria-label="Delete deal">🗑</button></span></div>`).join('')||'<p class="muted">No deals recorded.</p>'}<h3 style="margin-top:18px">Payouts</h3>${pay.map(p=>`<div class="ledger"><span>${esc(p.platform)} · ${esc(p.date)}<br><small class="muted">${esc(p.notes||'')}</small></span><span class="rowact"><b>${money(p.amount)}</b><button class="btn ghost mini" onclick="cyclePayout('${p.id}','${id}')">${esc(p.status)}</button><button class="btn ghost mini" onclick="delPayout('${p.id}','${id}')" aria-label="Delete payout">🗑</button></span></div>`).join('')||'<p class="muted">No payouts recorded.</p>'}<p class="notice">${b.link?'Live link: <a style="color:#f87171" target="_blank" rel="noopener" href="'+esc(b.link)+'">Open platform page</a>':''}</p>`);
   $('addChapter').onclick=()=>chapterForm(id);$('addContract').onclick=()=>contractForm(id);$('addBookPayout').onclick=()=>payoutForm(id);
-  $('exportBook').onclick=()=>{let parts=data.chapters.filter(c=>c.bookId===id).sort((a,b)=>a.created.localeCompare(b.created)).map(c=>'\n\n'+c.title+'\n\n'+(c.body||'[Uploaded file: '+c.fileName+']'));download((b.title||'manuscript').replace(/[^\w\- ]+/g,'').trim()+'.txt',new Blob([b.title+'\n'+parts.join('')],{type:'text/plain'}))}
+  $('exportBook').onclick=()=>{let parts=data.chapters.filter(c=>c.bookId===id).sort(chSort).map(c=>'\n\n'+c.title+'\n\n'+(c.body||'[Uploaded file: '+c.fileName+']'));download((b.title||'manuscript').replace(/[^\w\- ]+/g,'').trim()+'.txt',new Blob([b.title+'\n'+parts.join('')],{type:'text/plain'}))}
 }
 function chapterForm(bookId,cid){
   const old=cid?data.chapters.find(x=>x.id===cid):null;
